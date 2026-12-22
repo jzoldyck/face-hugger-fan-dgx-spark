@@ -22,14 +22,16 @@ Spark a little like a face hugger. It makes the DGX Spark not as pretty, but als
 
 ![Assembled Face Hugger Fan mounted beside an NVIDIA DGX Spark](docs/assets/face-hugger-fan-real-build.jpg)
 
-The photograph above shows the real assembled prototype. Both printable model
-files are included in this repository:
+The photograph above shows the real assembled prototype. Printable model files
+are included in this repository (the same fan body fits both the NVIDIA DGX
+Spark and the MSI EdgeXpert MS-C931):
 
-- [Download the fan body / cover STL](hardware/stl/face-hugger-fan-dgx-spark-body.stl)
-- [Download the two-arm set STL](hardware/stl/face-hugger-fan-dgx-spark-arms.stl)
+- [Download the shared fan body / cover STL](hardware/stl/face-hugger-fan-dgx-spark-body.stl)
+- [Download the arm set STL (NVIDIA DGX Spark)](hardware/stl/face-hugger-fan-dgx-spark-arms.stl)
+- [Download the arm set STL (MSI EdgeXpert MS-C931)](hardware/stl/face-hugger-fan-msi-edgexpert-arms.stl)
 
 See the [STL notes](hardware/stl/README.md) for dimensions, triangle counts,
-checksums, scale guidance, and the current printing and assembly caveats.
+checksums, fit preview, and printing guidance.
 
 ## What is here
 
